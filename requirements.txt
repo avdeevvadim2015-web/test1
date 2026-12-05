@@ -1,0 +1,5 @@
+streamlit>=1.45,<2
+requests>=2.32,<3
+python-dateutil>=2.9,<3
+lingua-language-detector==2.2.0
+pandas>=2.2,<4
